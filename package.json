@@ -1,0 +1,13 @@
+{
+  "name": "veepee-scraper",
+  "version": "1.0.0",
+  "description": "Scraper de marques VeePee via contrôle navigateur Playwright",
+  "main": "scrape.js",
+  "scripts": {
+    "scrape": "node scrape.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}

@@ -1,0 +1,4 @@
+node_modules/
+screenshots/*.png
+analysis/*.json
+analysis/*.md
